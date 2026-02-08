@@ -43,4 +43,5 @@ A sample dataset is created using a Python dictionary with the following columns
    ```bash
    git clone https://github.com/Lalith-srinivas/student-data-visualization.git
 2.Install required libraries:
+   ```bash
    pip install pandas matplotlib
